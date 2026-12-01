@@ -1,0 +1,6 @@
+first install Gyan.FFmpeg 
+and then do 
+ffmpeg -i videos/genai-lecture.mp4 -vn videos/audio.wav  thill extract audio from the cideo 
+
+
+whisper is a speech to text model

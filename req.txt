@@ -1,0 +1,10 @@
+ollama
+faster-whisper
+sentence-transformers
+faiss-cpu
+numpy
+groq 
+langchain
+langgraph
+dotenv
+langchain-groq

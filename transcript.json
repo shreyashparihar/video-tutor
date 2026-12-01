@@ -1,0 +1,1257 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.12,
+    "text": "So, before starting this video, I would love to thank the sponsor of this video, which is"
+  },
+  {
+    "start": 3.12,
+    "end": 4.12,
+    "text": "Scored Studio."
+  },
+  {
+    "start": 4.12,
+    "end": 8.6,
+    "text": "Now, if you are willing to practice interview problems, topic wise, this is the place where"
+  },
+  {
+    "start": 8.6,
+    "end": 12.4,
+    "text": "you should look for, because Scored Studio has over 2,000 plus problems."
+  },
+  {
+    "start": 12.4,
+    "end": 16.8,
+    "text": "And as all the problem solution in C++, Java as well as Python, if you are looking for"
+  },
+  {
+    "start": 16.8,
+    "end": 21.9,
+    "text": "a guided path, then you can find for Python, for DBMS, for object oriented programming,"
+  },
+  {
+    "start": 21.9,
+    "end": 25.92,
+    "text": "operating system, covered in networks, system design, web development, any other thing"
+  },
+  {
+    "start": 25.92,
+    "end": 29.96,
+    "text": "that you are looking for, you will find guided paths for every other thing over here."
+  },
+  {
+    "start": 29.96,
+    "end": 34.34,
+    "text": "So also, if you are looking for any top company questions, let's say if you are in interview"
+  },
+  {
+    "start": 34.34,
+    "end": 35.34,
+    "text": "at Amazon."
+  },
+  {
+    "start": 35.34,
+    "end": 38.96,
+    "text": "If you are looking for Amazon questions, you can get all the top Amazon coding questions"
+  },
+  {
+    "start": 38.96,
+    "end": 42.92,
+    "text": "via a tag and all the solutions in C++, Java as well as Python."
+  },
+  {
+    "start": 42.92,
+    "end": 46.64,
+    "text": "Also, if you have an interview schedule, you can read their interview experiences where"
+  },
+  {
+    "start": 46.64,
+    "end": 51.24,
+    "text": "there are 600 plus interview experiences from companies like Amazon, Microsoft, Adobe,"
+  },
+  {
+    "start": 51.24,
+    "end": 52.24,
+    "text": "Google, etc."
+  },
+  {
+    "start": 52.24,
+    "end": 53.64,
+    "text": "So, what are you waiting for?"
+  },
+  {
+    "start": 53.64,
+    "end": 56.36,
+    "text": "Cored Studio has a lot of free resources for interview preparation."
+  },
+  {
+    "start": 56.36,
+    "end": 57.96,
+    "text": "The link will be in the description."
+  },
+  {
+    "start": 57.96,
+    "end": 60.96,
+    "text": "Let me show you, check it out."
+  },
+  {
+    "start": 60.96,
+    "end": 65.36,
+    "text": "Hey, Viam, welcome back to the channel."
+  },
+  {
+    "start": 65.36,
+    "end": 68.68,
+    "text": "I hope you guys are doing extremely well."
+  },
+  {
+    "start": 68.68,
+    "end": 69.68,
+    "text": "Recursion."
+  },
+  {
+    "start": 69.68,
+    "end": 70.68,
+    "text": "Yes."
+  },
+  {
+    "start": 70.68,
+    "end": 74.68,
+    "text": "One of the toughest topics for the beginners is what I am going to start today."
+  },
+  {
+    "start": 74.68,
+    "end": 77.04,
+    "text": "So, it's going to be an entire playlist."
+  },
+  {
+    "start": 77.04,
+    "end": 78.88,
+    "text": "Do you need to know any prerequisites?"
+  },
+  {
+    "start": 78.88,
+    "end": 81.44,
+    "text": "Yes, there is a slight prerequisite."
+  },
+  {
+    "start": 81.44,
+    "end": 83.88,
+    "text": "You should be knowing what is a function."
+  },
+  {
+    "start": 83.88,
+    "end": 85.44,
+    "text": "Yes, what is a function?"
+  },
+  {
+    "start": 85.44,
+    "end": 88.16,
+    "text": "Like, how do you write a function to add two numbers?"
+  },
+  {
+    "start": 88.16,
+    "end": 89.56,
+    "text": "You should be knowing that much."
+  },
+  {
+    "start": 89.56,
+    "end": 94.16,
+    "text": "If you know how to write a function to add two numbers, that is more than enough to watch"
+  },
+  {
+    "start": 94.16,
+    "end": 95.16,
+    "text": "this playlist."
+  },
+  {
+    "start": 95.16,
+    "end": 99.56,
+    "text": "Well, this playlist means C++ or in Java doesn't matter."
+  },
+  {
+    "start": 99.56,
+    "end": 103.96,
+    "text": "Just watch this because I am going to write pseudo quotes and I am going to explain the entire"
+  },
+  {
+    "start": 103.96,
+    "end": 104.96,
+    "text": "concept."
+  },
+  {
+    "start": 104.96,
+    "end": 109.6,
+    "text": "So, language will not matter C++, Java, Python doesn't matter."
+  },
+  {
+    "start": 109.6,
+    "end": 110.6,
+    "text": "Okay."
+  },
+  {
+    "start": 110.6,
+    "end": 113.92,
+    "text": "So, to start of it, what is a recursion?"
+  },
+  {
+    "start": 113.92,
+    "end": 115.72,
+    "text": "Let's read the first line."
+  },
+  {
+    "start": 115.72,
+    "end": 119.72,
+    "text": "When a function calls itself, very important."
+  },
+  {
+    "start": 119.72,
+    "end": 125.92,
+    "text": "When a function calls itself, that means if I am writing this function and inside that,"
+  },
+  {
+    "start": 125.92,
+    "end": 130.92,
+    "text": "this function, inside this function, there is this function being called again."
+  },
+  {
+    "start": 130.92,
+    "end": 135.16,
+    "text": "So, this is what is the definition of the first line."
+  },
+  {
+    "start": 135.16,
+    "end": 140.44,
+    "text": "So, in order to understand this first line in depth, how does it work and everything."
+  },
+  {
+    "start": 140.44,
+    "end": 146.28,
+    "text": "Let's take a super cake example to print one using a function, like using a recursive"
+  },
+  {
+    "start": 146.28,
+    "end": 147.28,
+    "text": "function."
+  },
+  {
+    "start": 147.28,
+    "end": 151.6,
+    "text": "And once you have understood how recursion works, then we can understand the second line"
+  },
+  {
+    "start": 151.6,
+    "end": 155.84,
+    "text": "which states until a specified condition is met."
+  },
+  {
+    "start": 155.84,
+    "end": 158.48,
+    "text": "So, generally, there is a mean."
+  },
+  {
+    "start": 158.48,
+    "end": 163.0,
+    "text": "If you are using Java, there is a public static word mean, if you are using C++, it is"
+  },
+  {
+    "start": 163.0,
+    "end": 164.0,
+    "text": "an int mean."
+  },
+  {
+    "start": 164.0,
+    "end": 171.76,
+    "text": "So, if there is a mean and I am saying a function, let's assume I write the function as f, okay."
+  },
+  {
+    "start": 171.76,
+    "end": 173.28,
+    "text": "This is what I am calling."
+  },
+  {
+    "start": 173.28,
+    "end": 180.52,
+    "text": "And the f function is a void f function which says, hey, can you please print one in C++,"
+  },
+  {
+    "start": 180.52,
+    "end": 185.36,
+    "text": "it is going to be C out in Java, it is going to be system.out.printl."
+  },
+  {
+    "start": 185.36,
+    "end": 187.4,
+    "text": "And I call the same function again."
+  },
+  {
+    "start": 187.4,
+    "end": 190.64,
+    "text": "So, how does the program runs?"
+  },
+  {
+    "start": 190.64,
+    "end": 196.52,
+    "text": "First, the program comes to the int mean the execution, then it comes to the f and whenever"
+  },
+  {
+    "start": 196.52,
+    "end": 201.56,
+    "text": "you are calling the function, it straight away goes and calls this function void f."
+  },
+  {
+    "start": 201.56,
+    "end": 202.56,
+    "text": "Okay."
+  },
+  {
+    "start": 202.56,
+    "end": 204.8,
+    "text": "So, I am going and calling this function void f."
+  },
+  {
+    "start": 204.8,
+    "end": 212.04,
+    "text": "Now, the void of goes and prints this line one, yes, it executes this line one."
+  },
+  {
+    "start": 212.04,
+    "end": 219.64,
+    "text": "So, I can say if I am having an output screen on that output screen at this moment, one"
+  },
+  {
+    "start": 219.64,
+    "end": 220.64,
+    "text": "will be print."
+  },
+  {
+    "start": 220.64,
+    "end": 221.64,
+    "text": "Okay."
+  },
+  {
+    "start": 221.64,
+    "end": 227.64,
+    "text": "After this, this line is executed, which states calling of the function, like calling of"
+  },
+  {
+    "start": 227.64,
+    "end": 229.64,
+    "text": "the self function f."
+  },
+  {
+    "start": 229.64,
+    "end": 231.64,
+    "text": "So, how will this work?"
+  },
+  {
+    "start": 231.64,
+    "end": 236.04,
+    "text": "Will it again call back like this or how will it work?"
+  },
+  {
+    "start": 236.04,
+    "end": 241.28,
+    "text": "It eventually calls back the same function, but in order to understand in a much better"
+  },
+  {
+    "start": 241.28,
+    "end": 245.24,
+    "text": "way, what I will do is, I know, like if I just write it over here, there is a problem."
+  },
+  {
+    "start": 245.24,
+    "end": 249.4,
+    "text": "So, I will just create a replica of this function and I will write it over here."
+  },
+  {
+    "start": 249.4,
+    "end": 250.4,
+    "text": "Okay."
+  },
+  {
+    "start": 250.4,
+    "end": 255.8,
+    "text": "So, I am calling the replica of the function print one and again f."
+  },
+  {
+    "start": 255.8,
+    "end": 258.8,
+    "text": "So, this f again calls the same function."
+  },
+  {
+    "start": 258.8,
+    "end": 263.88,
+    "text": "So, basically, it calls the same function again because this function is in your memory,"
+  },
+  {
+    "start": 263.88,
+    "end": 264.88,
+    "text": "right."
+  },
+  {
+    "start": 264.88,
+    "end": 269.48,
+    "text": "So, it calls the same function again and again this first line, yes, again this first line"
+  },
+  {
+    "start": 269.48,
+    "end": 270.48,
+    "text": "is executed."
+  },
+  {
+    "start": 270.48,
+    "end": 276.6,
+    "text": "So, again, there will be an output of one and again, after this, this particular line will"
+  },
+  {
+    "start": 276.6,
+    "end": 277.6,
+    "text": "be executed."
+  },
+  {
+    "start": 277.6,
+    "end": 280.96,
+    "text": "So, how will this particular line get executed?"
+  },
+  {
+    "start": 280.96,
+    "end": 284.0,
+    "text": "It again calls the same function in memory."
+  },
+  {
+    "start": 284.0,
+    "end": 290.0,
+    "text": "So, if I write down the f function again, print one, f again."
+  },
+  {
+    "start": 290.0,
+    "end": 294.24,
+    "text": "So, this f will now go and call it perfect."
+  },
+  {
+    "start": 294.24,
+    "end": 297.8,
+    "text": "So, again, this line will be executed, print one."
+  },
+  {
+    "start": 297.8,
+    "end": 302.8,
+    "text": "So, again, you print it one and again, this line will be executed, which again calls"
+  },
+  {
+    "start": 302.8,
+    "end": 311.0,
+    "text": "one more same function in the memory, which is void f and again, it prints one and after"
+  },
+  {
+    "start": 311.0,
+    "end": 312.52,
+    "text": "that again, it calls f."
+  },
+  {
+    "start": 312.52,
+    "end": 319.04,
+    "text": "So, this, if you write the program, this keeps on going for every day, why?"
+  },
+  {
+    "start": 319.04,
+    "end": 324.2,
+    "text": "Because there is no stop condition, yes, there is not a condition where you say, okay,"
+  },
+  {
+    "start": 324.2,
+    "end": 329.4,
+    "text": "wait, no more going to call me again and again and again, there is no such condition."
+  },
+  {
+    "start": 329.4,
+    "end": 336.4,
+    "text": "Thereby, if I keep on writing, if I keep on writing, this will keep, like, sorry, this"
+  },
+  {
+    "start": 336.4,
+    "end": 339.76,
+    "text": "will keep calling someone, again, this will keep calling someone, again, this will keep"
+  },
+  {
+    "start": 339.76,
+    "end": 342.64,
+    "text": "calling someone and this will keep on going forever."
+  },
+  {
+    "start": 342.64,
+    "end": 348.96,
+    "text": "So, it's a non-ending recursion or I can say an infinite recursion, because you're calling"
+  },
+  {
+    "start": 348.96,
+    "end": 355.44,
+    "text": "the function again and again and again and there is no specified condition mentioned"
+  },
+  {
+    "start": 355.44,
+    "end": 358.12,
+    "text": "where you say that, hey, listen, now you're going to stop."
+  },
+  {
+    "start": 358.28,
+    "end": 363.84,
+    "text": "If there is no specified condition mentioned, it's going to fall under an infinite recursion,"
+  },
+  {
+    "start": 363.84,
+    "end": 365.36,
+    "text": "goes in calling, goes in calling."
+  },
+  {
+    "start": 365.36,
+    "end": 369.84,
+    "text": "So, if I show you this in my code editor, by the way, this is a sublime text editor"
+  },
+  {
+    "start": 369.84,
+    "end": 370.84,
+    "text": "that I use."
+  },
+  {
+    "start": 370.84,
+    "end": 375.92,
+    "text": "If you want to use the same format, you can use watch my video, how to install a sublime"
+  },
+  {
+    "start": 375.92,
+    "end": 376.92,
+    "text": "text."
+  },
+  {
+    "start": 376.92,
+    "end": 384.4,
+    "text": "So, this is, for sublime text, this is the intamine, you can write it in Java as well, print."
+  },
+  {
+    "start": 384.4,
+    "end": 388.32,
+    "text": "Print is calling C out of 1, which is again a print statement and again print."
+  },
+  {
+    "start": 388.32,
+    "end": 395.2,
+    "text": "So, if I run this, if I just have a run on this, what will happen is it will print unlimited"
+  },
+  {
+    "start": 395.2,
+    "end": 401.16,
+    "text": "once till it runs out of memory and throws a segmentation part because it just, see,"
+  },
+  {
+    "start": 401.16,
+    "end": 407.28,
+    "text": "it did print so much, but after this, it did ran out of memory because the program cannot"
+  },
+  {
+    "start": 407.28,
+    "end": 408.76,
+    "text": "keep on running, keep on running."
+  },
+  {
+    "start": 408.76,
+    "end": 414.44,
+    "text": "So, this is what we call as stack overflow, what is stack overflow?"
+  },
+  {
+    "start": 414.44,
+    "end": 418.4,
+    "text": "Let's understand, let's come back to the code."
+  },
+  {
+    "start": 418.4,
+    "end": 425.44,
+    "text": "So, if I show you the code, this was the main, correct, this was your main and this main"
+  },
+  {
+    "start": 425.44,
+    "end": 432.96,
+    "text": "called this f, right, this main, call this f and after this, this f, call this guy."
+  },
+  {
+    "start": 432.96,
+    "end": 442.32,
+    "text": "So, this f, yes, this f is not yet completed, this function called is not yet completed."
+  },
+  {
+    "start": 442.32,
+    "end": 445.6,
+    "text": "So, it will be waiting in the memory, correct?"
+  },
+  {
+    "start": 445.6,
+    "end": 453.84,
+    "text": "So, the weight, so there is a stack, yes, there is a stack, you don't need to know any"
+  },
+  {
+    "start": 453.84,
+    "end": 458.8,
+    "text": "specific definition of stack, just you can just take it as a thumb rule, there is a stack"
+  },
+  {
+    "start": 458.8,
+    "end": 464.0,
+    "text": "whenever you read data algorithms in the next chapters, you'll understand what is a stack,"
+  },
+  {
+    "start": 464.0,
+    "end": 470.72,
+    "text": "but let's understand this function called is this function called calls this f which indirectly"
+  },
+  {
+    "start": 470.72,
+    "end": 471.72,
+    "text": "calls this."
+  },
+  {
+    "start": 471.72,
+    "end": 475.76,
+    "text": "So, this function called is waiting, why?"
+  },
+  {
+    "start": 475.76,
+    "end": 480.68,
+    "text": "Because this function called has called this, so this will wait, where does this function"
+  },
+  {
+    "start": 480.68,
+    "end": 481.68,
+    "text": "call wait?"
+  },
+  {
+    "start": 481.68,
+    "end": 487.44,
+    "text": "I can say this function called waits in line number 2 because the line number 2 has been"
+  },
+  {
+    "start": 487.44,
+    "end": 493.72,
+    "text": "called and it is waiting, now this function called is called, over here you're calling"
+  },
+  {
+    "start": 493.72,
+    "end": 498.42,
+    "text": "this guy, if you see you're calling this guy, so apparently another function called"
+  },
+  {
+    "start": 498.42,
+    "end": 505.04,
+    "text": "with line number 2 is waiting, now this function called is called, again this guy is called,"
+  },
+  {
+    "start": 505.04,
+    "end": 509.36,
+    "text": "so another function called at line number 2 is waiting, so if you just keep on calling"
+  },
+  {
+    "start": 509.36,
+    "end": 513.8,
+    "text": "them, yes, if you just keep on calling them again and again and again, so these particular"
+  },
+  {
+    "start": 513.8,
+    "end": 519.16,
+    "text": "function calls will be waiting in memory, will be waiting in memory because they are yet"
+  },
+  {
+    "start": 519.16,
+    "end": 526.6,
+    "text": "not completed. Now when do you call a function to be computed? If the last line has been successfully"
+  },
+  {
+    "start": 526.6,
+    "end": 533.0,
+    "text": "executed but this has not been because because this call this guy hence the last line has not"
+  },
+  {
+    "start": 533.0,
+    "end": 541.0,
+    "text": "been completely executed. So this is the weight, this weight is what we call as stack overflow."
+  },
+  {
+    "start": 541.0,
+    "end": 545.08,
+    "text": "Now remember if you keep on calling, if you keep on calling like in the example in the"
+  },
+  {
+    "start": 545.08,
+    "end": 550.44,
+    "text": "sublime text you kept on calling. I went print 1, print 1, print 1 and at the end"
+  },
+  {
+    "start": 551.88,
+    "end": 559.08,
+    "text": "it stopped at 5, 2, 3, 0, 3, 7, like it's it's a compiler independent. So in some compilance it"
+  },
+  {
+    "start": 559.08,
+    "end": 566.04,
+    "text": "might go beyond that. So it did stop. Why? Because this particular stack space would be keeping"
+  },
+  {
+    "start": 566.04,
+    "end": 570.28,
+    "text": "F. Yes it would be keeping another F would be keeping another F would be keeping another F."
+  },
+  {
+    "start": 570.28,
+    "end": 576.6,
+    "text": "But this has a specific memory. It cannot just keep on keep on compiling up a lot of function calls"
+  },
+  {
+    "start": 576.6,
+    "end": 581.96,
+    "text": "because these function calls are yet not completed. So it cannot just keep on piling up in the memory."
+  },
+  {
+    "start": 581.96,
+    "end": 589.96,
+    "text": "So that is when the segmentation fault happens and it's commonly known as stack overflow."
+  },
+  {
+    "start": 589.96,
+    "end": 597.0,
+    "text": "When there is numerous function calls waiting due to recursion because you call the recursion."
+  },
+  {
+    "start": 597.0,
+    "end": 601.4,
+    "text": "So one function call was waiting. You called another. You called another. You called another. So"
+  },
+  {
+    "start": 601.4,
+    "end": 608.52,
+    "text": "it kept on waiting. This is what we call as stack overflow. Got it? So this is why infinite"
+  },
+  {
+    "start": 608.52,
+    "end": 613.64,
+    "text": "recursions are not written because because you'll end up having stack overflow and this is the stack"
+  },
+  {
+    "start": 614.12,
+    "end": 620.6,
+    "text": "space like these function calls are waiting. So in short this is the definition or the first line"
+  },
+  {
+    "start": 620.6,
+    "end": 625.4,
+    "text": "definition when a function called calls itself. I hope you have understood how the function"
+  },
+  {
+    "start": 625.4,
+    "end": 632.52,
+    "text": "call calls itself. Now we are going to understand until a specified condition is met. What does this"
+  },
+  {
+    "start": 632.52,
+    "end": 639.16,
+    "text": "mean? Now if you carefully observe we call this then this guy call this then this guy call this"
+  },
+  {
+    "start": 639.24,
+    "end": 645.8,
+    "text": "then this guy this guy call this then again this guy call this then this it will keep on going."
+  },
+  {
+    "start": 645.8,
+    "end": 650.68,
+    "text": "But there has to be a condition where you stop calling. That condition is something which is known as"
+  },
+  {
+    "start": 654.2,
+    "end": 660.04,
+    "text": "base condition. Yes base condition. So let's quickly write down the function. So assume I'm writing"
+  },
+  {
+    "start": 660.12,
+    "end": 669.24,
+    "text": "an f and just assume there is a global variable f kept it as count equal to 0 a global variable."
+  },
+  {
+    "start": 669.24,
+    "end": 679.0,
+    "text": "And over here I'm writing print count and I'm doing a counter plus plus and I'm calling the"
+  },
+  {
+    "start": 679.0,
+    "end": 685.72,
+    "text": "function. Now if I keep on doing counter plus plus what will this function like? I've already told"
+  },
+  {
+    "start": 686.2,
+    "end": 692.84,
+    "text": "you from the main if I call this function what will happen? Can you think what will happen?"
+  },
+  {
+    "start": 692.84,
+    "end": 699.24,
+    "text": "Yes I think you can. This function call will ultimately call this guy then the print of count will"
+  },
+  {
+    "start": 699.24,
+    "end": 706.92,
+    "text": "happen and what's the value of count initially 0. So the output screen will print 0 correct the"
+  },
+  {
+    "start": 706.92,
+    "end": 712.76,
+    "text": "output screen will print 0. Next counter plus plus will happen. So the counter value will change"
+  },
+  {
+    "start": 712.76,
+    "end": 719.96,
+    "text": "to 1 and after this this function will again be called to f of 0 and again print of count will be"
+  },
+  {
+    "start": 719.96,
+    "end": 726.04,
+    "text": "called but this time counter value is 1. So one will be printed again you'll do a counter plus plus"
+  },
+  {
+    "start": 726.04,
+    "end": 732.28,
+    "text": "so counter is increased to 2 again you'll call this function and again this will call someone else"
+  },
+  {
+    "start": 732.28,
+    "end": 740.2,
+    "text": "so it keeps on going like this and you'll be doing print count counter plus plus again and again"
+  },
+  {
+    "start": 740.92,
+    "end": 746.6,
+    "text": "so you keep on doing and again print of count will print the next 2 counter plus plus will make it"
+  },
+  {
+    "start": 746.6,
+    "end": 753.56,
+    "text": "3 and again this will call this will keep on going. Now you need to stop it somewhere so the condition"
+  },
+  {
+    "start": 753.56,
+    "end": 763.16,
+    "text": "that you use to stop it is known as the base condition yes the condition that you use to say that"
+  },
+  {
+    "start": 763.32,
+    "end": 769.08,
+    "text": "listen you're no more going to call it you've got to stop so assume I say that we're going to print"
+  },
+  {
+    "start": 769.08,
+    "end": 776.28,
+    "text": "only up till 3 as you I'm saying you're going to only print up till 3 so how will you modify it"
+  },
+  {
+    "start": 776.28,
+    "end": 783.08,
+    "text": "so you'll basically say function let's understand how this works right at the starting right at the"
+  },
+  {
+    "start": 783.08,
+    "end": 788.12,
+    "text": "starting of the function you're going to say initially the count is 0 you're going to say if"
+  },
+  {
+    "start": 789.08,
+    "end": 797.48,
+    "text": "count is equal to equal to 4 I am going to return okay I'm going to return I'll explain you this as"
+  },
+  {
+    "start": 797.48,
+    "end": 806.92,
+    "text": "well I'm going to return else I'm going to print count I'm going to do a count of plus plus"
+  },
+  {
+    "start": 807.8,
+    "end": 814.52,
+    "text": "and I'm going to call the function and in the main yes in the main I'm going to call this"
+  },
+  {
+    "start": 814.52,
+    "end": 821.32,
+    "text": "function so if I ask how will this work let's understand so let's first keep the output"
+  },
+  {
+    "start": 822.76,
+    "end": 829.64,
+    "text": "screen let's see how this works so I'm saying function this function is called by a mean"
+  },
+  {
+    "start": 829.64,
+    "end": 836.76,
+    "text": "it goes and calls this particular function what's the first line counter is equal to 4 is it"
+  },
+  {
+    "start": 836.76,
+    "end": 845.32,
+    "text": "counter is 0 so counter is not equal to 4 perfect next goes to the next line which says print count"
+  },
+  {
+    "start": 845.32,
+    "end": 855.16,
+    "text": "was a value of count the value of count is 0 so you print 0 correct next count plus plus"
+  },
+  {
+    "start": 856.12,
+    "end": 865.4,
+    "text": "that means counter becomes 1 this line is executed next function has been called so in the stack space"
+  },
+  {
+    "start": 866.12,
+    "end": 873.32,
+    "text": "this function will be awaiting this function will await in the stack space so in the stack space"
+  },
+  {
+    "start": 873.96,
+    "end": 881.88,
+    "text": "this function which is the line number line number 1 2 3 4 5 in line number 5 this function"
+  },
+  {
+    "start": 881.88,
+    "end": 889.96,
+    "text": "awaits why because it goes and again calls the same function in the memory which this time checks"
+  },
+  {
+    "start": 890.04,
+    "end": 898.04,
+    "text": "is count equal to 4 and then returns print again the same thing count count the plus plus"
+  },
+  {
+    "start": 899.4,
+    "end": 908.28,
+    "text": "f this time is count equal to 4 no print count counts value is 1 so to make things simpler let's"
+  },
+  {
+    "start": 908.28,
+    "end": 914.6,
+    "text": "keep count as 2 so that we don't have to print a lot of times of count as 3 count as 3 let's keep"
+  },
+  {
+    "start": 914.6,
+    "end": 918.92,
+    "text": "count as 3 so that we don't have to print a lot of times so count as printed again count"
+  },
+  {
+    "start": 918.92,
+    "end": 924.44,
+    "text": "a plus plus so this line has been executed function has been called so the moment you call the"
+  },
+  {
+    "start": 924.44,
+    "end": 931.8,
+    "text": "function this guy is this guy goes into the stack space saying that okay another function call"
+  },
+  {
+    "start": 931.8,
+    "end": 941.4,
+    "text": "at line number 5 awaits to be completed so you again go and say f of if count is equal to 3"
+  },
+  {
+    "start": 941.4,
+    "end": 949.64,
+    "text": "is it count is 2 so it's not so this line is still not executed you will print count"
+  },
+  {
+    "start": 950.52,
+    "end": 956.28,
+    "text": "then you will do a count a plus plus so print count will be executed prints count a plus plus"
+  },
+  {
+    "start": 956.28,
+    "end": 963.96,
+    "text": "makes it 3 and then again you'll call the function okay now this guy will again go into the stack"
+  },
+  {
+    "start": 964.28,
+    "end": 972.36,
+    "text": "space saying I'm still awaited I'm still awaited to be completed and this time this function call"
+  },
+  {
+    "start": 972.36,
+    "end": 980.2,
+    "text": "will again call some other function but this moment count equal to equal to 3 and count is if you"
+  },
+  {
+    "start": 980.2,
+    "end": 987.64,
+    "text": "carefully observe count is indeed yes count is indeed 3 count is indeed 3 so you can say that"
+  },
+  {
+    "start": 988.44,
+    "end": 997.48,
+    "text": "this line yes this line will be executed and you will say return and you will say return"
+  },
+  {
+    "start": 997.48,
+    "end": 1006.28,
+    "text": "thereby all these lines like all these lines will not be executed all these next three lines will"
+  },
+  {
+    "start": 1006.28,
+    "end": 1013.64,
+    "text": "not be executed and the moment you return this function is terminated remember if you are writing"
+  },
+  {
+    "start": 1013.64,
+    "end": 1020.68,
+    "text": "a return statement inside a function the function gets terminated then and there so this says okay"
+  },
+  {
+    "start": 1020.68,
+    "end": 1027.8,
+    "text": "I'm over I'm over so this function called call this but this is over now the moment you come over"
+  },
+  {
+    "start": 1027.8,
+    "end": 1036.36,
+    "text": "here this guy gets out of the stack space saying okay it's time to be executed so this line is over"
+  },
+  {
+    "start": 1036.36,
+    "end": 1043.08,
+    "text": "now and this time it comes over here and now it goes back why because the function call is over"
+  },
+  {
+    "start": 1043.08,
+    "end": 1049.4,
+    "text": "if the function call is over you can directly go back next it comes over here again you can say this"
+  },
+  {
+    "start": 1049.4,
+    "end": 1056.44,
+    "text": "is done again goes back because this function call is again over now this is also completed goes back"
+  },
+  {
+    "start": 1056.44,
+    "end": 1065.4,
+    "text": "to the f and this line gets completed so this is at the end completed so what happened was you you"
+  },
+  {
+    "start": 1065.4,
+    "end": 1073.56,
+    "text": "called called called called this guy said I'm over went back went back went back this is what"
+  },
+  {
+    "start": 1074.36,
+    "end": 1083.48,
+    "text": "we call as a specified condition because you specified that counter has to be three only till then"
+  },
+  {
+    "start": 1083.48,
+    "end": 1088.92,
+    "text": "keep calling keep calling the moment the moment the counter was three if you carefully observe over here"
+  },
+  {
+    "start": 1089.88,
+    "end": 1098.28,
+    "text": "the moment the counter was three you said stop and return it's like you stopped it you no more call"
+  },
+  {
+    "start": 1098.28,
+    "end": 1104.84,
+    "text": "this function line because you stopped and due to that stoppage the other guys also completed"
+  },
+  {
+    "start": 1104.84,
+    "end": 1110.84,
+    "text": "their function calls and this time there was no stack overflow because you did not call any further"
+  },
+  {
+    "start": 1110.92,
+    "end": 1119.56,
+    "text": "than three recursion calls so this stop condition is what we call as base condition now remember there"
+  },
+  {
+    "start": 1119.56,
+    "end": 1124.6,
+    "text": "can be a single base condition there can be a multiple base condition I'll be talking about all of"
+  },
+  {
+    "start": 1124.6,
+    "end": 1132.04,
+    "text": "them in the upcoming video but I am assuming you have understood the entire stuff I'll try to"
+  },
+  {
+    "start": 1132.04,
+    "end": 1137.64,
+    "text": "code this up so if you see the code now this and what we will do is we'll keep a counter variable"
+  },
+  {
+    "start": 1137.64,
+    "end": 1143.72,
+    "text": "as zero okay and what we are doing is we are printing count and we have something like count is"
+  },
+  {
+    "start": 1143.72,
+    "end": 1148.52,
+    "text": "equal to three then you can simply return or else you can see how count and do a count plus plus"
+  },
+  {
+    "start": 1148.52,
+    "end": 1153.8,
+    "text": "this was the code now let's run it this time so if we run it this time you'll see the zero one"
+  },
+  {
+    "start": 1153.8,
+    "end": 1161.24,
+    "text": "two being printed because print went on and called the functions and this is the simple dry run"
+  },
+  {
+    "start": 1161.24,
+    "end": 1167.0,
+    "text": "now what is the recursion tree now there's something in recursion which you'll be hearing a lot"
+  },
+  {
+    "start": 1167.64,
+    "end": 1176.84,
+    "text": "recursion tree now if you carefully observe in order to explain you I wrote the entire function then"
+  },
+  {
+    "start": 1176.84,
+    "end": 1181.24,
+    "text": "I again wrote the entire function then I again wrote the entire function then I again wrote the entire"
+  },
+  {
+    "start": 1181.24,
+    "end": 1189.24,
+    "text": "function but will someone do this every now and then no so this is basically truncated into a very"
+  },
+  {
+    "start": 1189.24,
+    "end": 1196.6,
+    "text": "simple thing what we call as a recursion tree so basically I'll say the first function was called"
+  },
+  {
+    "start": 1196.6,
+    "end": 1203.72,
+    "text": "which is specifically this guy and then this guy called f so this guy again called f"
+  },
+  {
+    "start": 1205.24,
+    "end": 1217.4,
+    "text": "then this guy again called f and then this guy again called f so again called f but this guy"
+  },
+  {
+    "start": 1218.2,
+    "end": 1226.84,
+    "text": "returned this guy if you carefully observe this guy returned so what you'll do is you return so"
+  },
+  {
+    "start": 1226.84,
+    "end": 1231.08,
+    "text": "you went you went you went and you returned and you returned and you returned"
+  },
+  {
+    "start": 1231.08,
+    "end": 1235.8,
+    "text": "instead of writing the entire function we basically represent them in terms of f"
+  },
+  {
+    "start": 1236.68,
+    "end": 1241.16,
+    "text": "okay and that is what we call as recursion tree but we're talking about depth and recursion like"
+  },
+  {
+    "start": 1241.16,
+    "end": 1244.84,
+    "text": "I'll be doing a lot more problems so you'll understand what is the concept of recursion tree"
+  },
+  {
+    "start": 1244.84,
+    "end": 1249.0,
+    "text": "so basically the same function called is what I've represented in a smaller"
+  },
+  {
+    "start": 1250.04,
+    "end": 1258.76,
+    "text": "smaller representation and that is what we call as recursion tree so in order to summarize the class"
+  },
+  {
+    "start": 1258.76,
+    "end": 1265.56,
+    "text": "I hope you have understood everything like what is recursion like calling the function within itself"
+  },
+  {
+    "start": 1265.56,
+    "end": 1271.0,
+    "text": "infinite recursion after that you have understood what is a base case the moment you say that"
+  },
+  {
+    "start": 1271.0,
+    "end": 1276.92,
+    "text": "hillison there you are not going to perform the below lines you go back there's no more no more"
+  },
+  {
+    "start": 1276.92,
+    "end": 1282.36,
+    "text": "recursion being called go back so that is what the base cases you also understood what is a stack"
+  },
+  {
+    "start": 1282.36,
+    "end": 1291.48,
+    "text": "overflow a stack space stack space is the space where the remaining non executed functions like"
+  },
+  {
+    "start": 1291.48,
+    "end": 1297.4,
+    "text": "non completed functions rather because this function this guy was called so this function was"
+  },
+  {
+    "start": 1298.2,
+    "end": 1304.04,
+    "text": "yet to be completed so stack space stores the yet to be completed once and there is something which is"
+  },
+  {
+    "start": 1304.04,
+    "end": 1311.48,
+    "text": "known as recursion tree it's basically the diagram in which the function called someone then that guy"
+  },
+  {
+    "start": 1311.48,
+    "end": 1319.08,
+    "text": "called someone it's basically a shorter version of the diagrammatic explanation that I gave you so"
+  },
+  {
+    "start": 1319.08,
+    "end": 1324.6,
+    "text": "I hope you have understood all these three things okay so in the next video I'll be doing a couple"
+  },
+  {
+    "start": 1324.6,
+    "end": 1330.68,
+    "text": "I think three or four problems I'll be learning recursion in more depth so just in case you have"
+  },
+  {
+    "start": 1330.68,
+    "end": 1336.28,
+    "text": "understood recursion in entire depth like a theory concept please please please make sure you like"
+  },
+  {
+    "start": 1336.28,
+    "end": 1341.08,
+    "text": "this video and if you're new to our channel please do consider subscribing and yes if you haven't yet"
+  },
+  {
+    "start": 1341.08,
+    "end": 1345.96,
+    "text": "checked our striver's SD sheet the link will be in the description please check it out because a lot"
+  },
+  {
+    "start": 1345.96,
+    "end": 1351.56,
+    "text": "of people are getting placed using that particular SD sheet and yeah with this I'll be wrapping up"
+  },
+  {
+    "start": 1351.56,
+    "end": 1355.64,
+    "text": "this video let's meet in the next one where we will be solving some problems from recursion"
+  }
+]
